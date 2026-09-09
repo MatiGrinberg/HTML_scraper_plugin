@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@utility glass-panel {
+  @apply bg-white/70 backdrop-blur-md border border-white/40 shadow-lg rounded-xl;
+}
+
+/* Custom scrollbar utility for slate theme */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #334155; /* slate-700 */
+  border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #475569; /* slate-600 */
+}
+
